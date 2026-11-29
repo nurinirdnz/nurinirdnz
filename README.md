@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF4B8,45:FACC15,100:EAB308&height=200&section=header&text=NURIN%20IRDINA&fontSize=52&fontColor=171717&fontAlignY=38&desc=Aspiring%20Business%20and%20Data%20Analyst%20%C2%B7%20Builds%20Full-Stack%20and%20AI%20Apps&descAlignY=60&descSize=17&animation=fadeIn" alt="Nurin Irdina — Aspiring Business & Data Analyst" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF4B8,45:FACC15,100:EAB308&height=200&section=header&text=NURIN%20IRDINA&fontSize=52&fontColor=171717&fontAlignY=38&desc=Aspiring%20AI%20Software%20Engineer%20%C2%B7%20Builds%20Full-Stack%20and%20AI%20Systems&descAlignY=60&descSize=17&animation=fadeIn" alt="Nurin Irdina — Aspiring AI Software Engineer" />
 
 **🎓 Third-Year BSc (Hons.) Computer Science · Universiti Teknologi MARA (UiTM)**
 
@@ -13,7 +13,7 @@
 
 ## ✨ About Me
 
-I'm a Computer Science student pursuing a career as a **Business & Data Analyst**. I bridge business goals and technical delivery—from **gathering requirements and modeling data** to **uncovering insights and building full-stack & AI applications** that put those insights into action.
+I'm a Computer Science student pursuing a career as an **AI Software Engineer**. I build intelligent, reliable applications end to end—combining **LLM/RAG pipelines, machine learning, and automated evaluation** with **clean backend APIs, databases, and full-stack interfaces**.
 
 ---
 
@@ -21,8 +21,8 @@ I'm a Computer Science student pursuing a career as a **Business & Data Analyst*
 
 <div align="center">
 
-<a href="https://github.com/nurinirdnz/SimeTown"><img width="400" src="./assets/projects/simetown.svg" alt="SimeTown — multi-role smart township prototype" /></a>
 <a href="https://github.com/nurinirdnz/csc649-group03-finwiseiq"><img width="400" src="./assets/projects/finwiseiq.svg" alt="FinWiseIQ — AI RAG chatbot for Islamic Finance and Malaysian Financial Compliance" /></a>
+<a href="https://github.com/nurinirdnz/SimeTown"><img width="400" src="./assets/projects/simetown.svg" alt="SimeTown — multi-role smart township prototype" /></a>
 <a href="https://github.com/nurinirdnz/Jom-Dekan"><img width="400" src="./assets/projects/jomdekan.svg" alt="JomDekan — academic collaboration platform" /></a>
 <a href="https://github.com/nurinirdnz/Jom-Beli"><img width="400" src="./assets/projects/jombeli.svg" alt="JomBeli — full-stack e-commerce app" /></a>
 
@@ -36,9 +36,9 @@ I'm a Computer Science student pursuing a career as a **Business & Data Analyst*
 <summary><b>📖 Project highlights & my role</b></summary>
 <br />
 
-- **🏙️ SimeTown:** Team Leader for the Sime Darby Property University Hackathon 2026. Aligned system design and UX with the challenge brief, contributed to full-stack development, and pitched the multi-role township prototype.
 - **💬 FinWiseIQ:** Designed the RAG architecture, Sentence Transformer embeddings, semantic retrieval with relevance fallback, conversation memory, and end-to-end evaluation grounded in BNM, SC Malaysia, IFSB, and FATF sources.
-- **🎓 JomDekan:** Built an all-in-one academic hub for notes, discussions, tutoring, and AI study tools using React, TypeScript, Node.js, PostgreSQL, OpenAI API, and Docker.
+- **🏙️ SimeTown:** Team Leader for the Sime Darby Property University Hackathon 2026. Aligned system design and UX with the challenge brief, contributed to full-stack development, and pitched the multi-role township prototype.
+- **🎓 JomDekan:** Built an all-in-one academic hub with AI-powered study tools, resource sharing, discussions, and tutoring using React, TypeScript, Node.js, PostgreSQL, OpenAI API, and Docker.
 - **🛒 JomBeli:** Built during the KADA AI-Enabled Full Stack Bootcamp with JWT authentication, Redis caching, server-side price validation, and atomic PostgreSQL transactions with price snapshots.
 
 </details>
@@ -58,8 +58,8 @@ I'm a Computer Science student pursuing a career as a **Business & Data Analyst*
 
 <img src="https://skillicons.dev/icons?i=python,java,js,ts,php,postgres,mysql,react,nodejs,express,tailwind,tensorflow,git,githubactions,docker&perline=15&theme=light" alt="Python, Java, JavaScript, TypeScript, PHP, PostgreSQL, MySQL, React, Node.js, Express, Tailwind, TensorFlow, Git, GitHub Actions, Docker" />
 
-**Analytics & Business:** SQL · Oracle SQL · SPSS · Requirements & System Analysis · UML & ERD  
-**Engineering & AI:** REST APIs · RAG / LLM Integration · Agile/Scrum · Automated Testing
+**AI & ML:** RAG Pipelines · LLM Integration (OpenAI API) · Sentence Transformers · scikit-learn · XGBoost · AI Evaluation  
+**Software Engineering:** REST APIs · System Design · SQL & Oracle SQL · CI/CD & Automated Testing · Agile/Scrum
 
 </div>
 
@@ -77,7 +77,7 @@ I'm a Computer Science student pursuing a career as a **Business & Data Analyst*
 
 <br /><br />
 
-**Always happy to talk data, analytics, or projects. Let's connect on [LinkedIn](https://www.linkedin.com/in/nurinirdinaz/).**
+**Always happy to talk AI engineering, software systems, or projects. Let's connect on [LinkedIn](https://www.linkedin.com/in/nurinirdinaz/).**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF4B8,45:FACC15,100:EAB308&height=100&section=footer" alt="" />
 
