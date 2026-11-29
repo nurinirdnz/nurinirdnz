@@ -22,7 +22,7 @@ I'm a Computer Science student pursuing a career as a **Business & Data Analyst*
 <div align="center">
 
 <a href="https://github.com/nurinirdnz/SimeTown"><img width="400" src="./assets/projects/simetown.svg" alt="SimeTown — multi-role smart township prototype" /></a>
-<a href="https://github.com/nurinirdnz/Final-Year-Project"><img width="400" src="./assets/projects/final-year-project.svg" alt="Final Year Project — AI fire hotspot and haze risk prioritisation in Sarawak" /></a>
+<a href="https://github.com/nurinirdnz/csc649-group03-finwiseiq"><img width="400" src="./assets/projects/finwiseiq.svg" alt="FinWiseIQ — AI RAG chatbot for Islamic Finance and Malaysian Financial Compliance" /></a>
 <a href="https://github.com/nurinirdnz/Jom-Dekan"><img width="400" src="./assets/projects/jomdekan.svg" alt="JomDekan — academic collaboration platform" /></a>
 <a href="https://github.com/nurinirdnz/Jom-Beli"><img width="400" src="./assets/projects/jombeli.svg" alt="JomBeli — full-stack e-commerce app" /></a>
 
@@ -37,15 +37,15 @@ I'm a Computer Science student pursuing a career as a **Business & Data Analyst*
 <br />
 
 - **🏙️ SimeTown:** Team Leader for the Sime Darby Property University Hackathon 2026. Aligned system design and UX with the challenge brief, contributed to full-stack development, and pitched the multi-role township prototype.
-- **🔥 AI Fire Hotspot & Haze Risk (FYP · Ongoing):** Combines NASA FIRMS satellite data with weather and air-quality metrics to classify hotspots, forecast next-day haze, and rank transboundary haze risk in Sarawak on an interactive dashboard.
+- **💬 FinWiseIQ:** Designed the RAG architecture, Sentence Transformer embeddings, semantic retrieval with relevance fallback, conversation memory, and end-to-end evaluation grounded in BNM, SC Malaysia, IFSB, and FATF sources.
 - **🎓 JomDekan:** Built an all-in-one academic hub for notes, discussions, tutoring, and AI study tools using React, TypeScript, Node.js, PostgreSQL, OpenAI API, and Docker.
 - **🛒 JomBeli:** Built during the KADA AI-Enabled Full Stack Bootcamp with JWT authentication, Redis caching, server-side price validation, and atomic PostgreSQL transactions with price snapshots.
 
 </details>
 
-### 📂 More Projects
+### 🚧 Currently Building & More Projects
 
-- **💬 [FinWiseIQ](https://github.com/nurinirdnz/csc649-group03-finwiseiq)** — AI-powered RAG chatbot for Islamic Finance and Malaysian financial compliance.
+- **🔥 [AI Fire Hotspot & Haze Risk Monitor](https://github.com/nurinirdnz/Final-Year-Project)** *(Final Year Project · Ongoing)* — Combining NASA FIRMS satellite fire data with weather and air-quality metrics to classify hotspots and rank transboundary haze risk in Sarawak *(Python, pandas, scikit-learn, XGBoost, Streamlit, Folium)*.
 - **⚙️ [CI/CD & Automated Testing Lab](https://github.com/nurinirdnz/CSC640-week4-lab)** — Automated build and testing pipelines using GitHub Actions.
 - **🐾 CNN Animal Image Classifier** — Deep learning image classification web app *(TensorFlow, Streamlit)*.
 - **🏥 Clinical Management System** — Relational database-backed clinic workflow system *(PHP, Oracle SQL)*.
