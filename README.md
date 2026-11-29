@@ -13,7 +13,7 @@
 
 ## ✨ About Me
 
-I'm a Computer Science student preparing for a career in **Business & Data Analytics**. I bridge the gap between business problems and technical solutions—from **gathering requirements and modeling data** to **analyzing insights and building full-stack & AI applications**.
+I'm a Computer Science student pursuing a career as a **Business & Data Analyst**. I bridge business goals and technical delivery—from **gathering requirements and modeling data** to **uncovering insights and building full-stack & AI applications** that put those insights into action.
 
 ---
 
@@ -26,53 +26,29 @@ I'm a Computer Science student preparing for a career in **Business & Data Analy
 <a href="https://github.com/nurinirdnz/Jom-Dekan"><img width="400" src="./assets/projects/jomdekan.svg" alt="JomDekan — academic collaboration platform" /></a>
 <a href="https://github.com/nurinirdnz/Jom-Beli"><img width="400" src="./assets/projects/jombeli.svg" alt="JomBeli — full-stack e-commerce app" /></a>
 
+<br />
+
+🌐 **Live Demo:** [Try SimeTown](https://simetown.onrender.com/) <sub>*(independent student prototype with simulated data; not an official Sime Darby Property product)*</sub>
+
 </div>
 
-### 🏙️ SimeTown — Smart Township Super-App
-**Team Leader · Sime Darby Property University Hackathon 2026**
+<details>
+<summary><b>📖 Project highlights & my role</b></summary>
+<br />
 
-Multi-role township platform connecting residents, merchants, couriers, guards, and management with role-based dashboards, incident tracking, smart parcel lockers, and flood alerts. Led the team across system design, UX alignment, full-stack development, and the final pitch.
+- **🏙️ SimeTown:** Team Leader for the Sime Darby Property University Hackathon 2026. Aligned system design and UX with the challenge brief, contributed to full-stack development, and pitched the multi-role township prototype.
+- **🔥 AI Fire Hotspot & Haze Risk (FYP · Ongoing):** Combines NASA FIRMS satellite data with weather and air-quality metrics to classify hotspots, forecast next-day haze, and rank transboundary haze risk in Sarawak on an interactive dashboard.
+- **🎓 JomDekan:** Built an all-in-one academic hub for notes, discussions, tutoring, and AI study tools using React, TypeScript, Node.js, PostgreSQL, OpenAI API, and Docker.
+- **🛒 JomBeli:** Built during the KADA AI-Enabled Full Stack Bootcamp with JWT authentication, Redis caching, server-side price validation, and atomic PostgreSQL transactions with price snapshots.
 
-**Stack:** TypeScript · Full-Stack · System Design · UI/UX  
-🔗 [Repository](https://github.com/nurinirdnz/SimeTown) · 🌐 [Live Demo](https://simetown.onrender.com/)
+</details>
 
-<sub>Independent student prototype with simulated data; not an official Sime Darby Property product.</sub>
+### 📂 More Projects
 
----
-
-### 💬 FinWiseIQ — Islamic Finance & Compliance AI Chatbot
-An AI-powered **Retrieval-Augmented Generation (RAG)** chatbot built for Islamic Finance and Malaysian financial compliance, helping users get grounded, easy-to-understand answers on Shariah principles and regulatory guidelines.
-
-**Stack:** Python · RAG · LLM · AI Chatbot  
-🔗 [Repository](https://github.com/nurinirdnz/csc649-group03-finwiseiq)
-
----
-
-### 🔥 AI Fire Hotspot & Haze Risk Monitor _(Final Year Project · Ongoing)_
-Combines NASA FIRMS satellite fire data with weather and air-quality metrics to classify hotspots, forecast next-day haze, and rank transboundary haze risks in Sarawak through an interactive monitoring dashboard for decision-makers.
-
-**Stack:** Python · pandas · scikit-learn · XGBoost · Streamlit · Folium  
-🔗 [Repository](https://github.com/nurinirdnz/Final-Year-Project)
-
----
-
-### 🎓 JomDekan — Academic Collaboration Platform
-All-in-one student platform for sharing study resources, joining discussions, finding tutors, and using AI study tools—replacing scattered group chats and shared drives.
-
-**Stack:** React · TypeScript · Node.js · Express · PostgreSQL · OpenAI API · Docker  
-🔗 [Repository](https://github.com/nurinirdnz/Jom-Dekan)
-
----
-
-### 🛒 JomBeli — Full-Stack E-Commerce App
-Built during the **KADA AI-Enabled Full Stack Bootcamp**. Features JWT authentication, Redis caching, server-side price validation, and atomic PostgreSQL order transactions with price snapshots to keep order history accurate.
-
-**Stack:** React · Zustand · Tailwind CSS · Node.js · Express · PostgreSQL · Redis  
-🔗 [Repository](https://github.com/nurinirdnz/Jom-Beli)
-
----
-
-**Other Work:** [CI/CD & Automated Testing Lab](https://github.com/nurinirdnz/CSC640-week4-lab) (GitHub Actions) · CNN Animal Image Classifier (TensorFlow, Streamlit) · Clinical Management System (PHP, Oracle SQL)
+- **💬 [FinWiseIQ](https://github.com/nurinirdnz/csc649-group03-finwiseiq)** — AI-powered RAG chatbot for Islamic Finance and Malaysian financial compliance.
+- **⚙️ [CI/CD & Automated Testing Lab](https://github.com/nurinirdnz/CSC640-week4-lab)** — Automated build and testing pipelines using GitHub Actions.
+- **🐾 CNN Animal Image Classifier** — Deep learning image classification web app *(TensorFlow, Streamlit)*.
+- **🏥 Clinical Management System** — Relational database-backed clinic workflow system *(PHP, Oracle SQL)*.
 
 ---
 
