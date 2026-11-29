@@ -11,13 +11,13 @@
 
 </div>
 
-## ✨ About me
+## ✨ About Me
 
-I'm a Computer Science student working towards a career as a **Business & Data Analyst**. I understand systems end to end: I can **gather requirements, model the data, analyse it, and build the application** that puts the insight in front of people.
+I'm a Computer Science student preparing for a career in **Business & Data Analytics**. I bridge the gap between business problems and technical solutions—from **gathering requirements and modeling data** to **analyzing insights and building full-stack & AI applications**.
 
 ---
 
-## 🚀 Featured projects
+## 🚀 Featured Projects
 
 <div align="center">
 
@@ -28,55 +28,62 @@ I'm a Computer Science student working towards a career as a **Business & Data A
 
 </div>
 
-### 🏙️ SimeTown — Township Super-App
-
+### 🏙️ SimeTown — Smart Township Super-App
 **Team Leader · Sime Darby Property University Hackathon 2026**
 
-<!-- TODO: add your result, e.g. "Finalist (top X of Y teams)" -->
+Multi-role township platform connecting residents, merchants, couriers, guards, and management with role-based dashboards, incident tracking, smart parcel lockers, and flood alerts. Led the team across system design, UX alignment, full-stack development, and the final pitch.
 
-A multi-role township prototype connecting residents, merchants, couriers, guards and management, with role-based dashboards, incident tracking, smart parcel lockers, flood alerts and sustainability rewards. I led the team, aligned the technical design and UX with the challenge brief, and contributed to development and the pitch.
+**Stack:** TypeScript · Full-Stack · System Design · UI/UX  
+🔗 [Repository](https://github.com/nurinirdnz/SimeTown) · 🌐 [Live Demo](https://simetown.onrender.com/)
 
-**Stack:** TypeScript · Full-Stack · System Design · UI/UX
-🔗 [Repository](https://github.com/nurinirdnz/SimeTown) · 🌐 [Live demo](https://simetown.onrender.com/)
-
-<sub>Independent student prototype, not an official Sime Darby Property product. Demo data is simulated.</sub>
-
-### 🔥 Final Year Project — AI Fire Hotspot & Haze Risk _(ongoing)_
-
-Combines NASA FIRMS satellite fire detections with weather and air-quality data to classify persistent vs short-lived hotspots, predict next-day haze, and rank hotspots by transboundary haze risk for Sarawak, delivered through a monitoring dashboard for decision-makers.
-
-<!-- TODO: add real progress, e.g. "Baseline XGBoost model: X% accuracy on N hotspots" -->
-
-**Stack:** Python · pandas · scikit-learn · XGBoost · Streamlit · Folium
-🔗 [Repository](https://github.com/nurinirdnz/Final-Year-Project)
-
-### 🎓 JomDekan — Academic Collaboration Platform
-
-One place for students to share resources, discuss, find tutors and use AI study tools, replacing scattered group chats and drives.
-
-<!-- TODO: add a concrete detail, e.g. number of testers or the database schema you designed -->
-
-**Stack:** React · TypeScript · Node.js · Express · PostgreSQL · OpenAI API · Docker
-🔗 [Repository](https://github.com/nurinirdnz/Jom-Dekan)
-
-### 🛒 JomBeli — Full-Stack E-Commerce
-
-Built during the **KADA AI-Enabled Full Stack Bootcamp**. Orders and their items are saved in a single PostgreSQL transaction with a price snapshot, so order history stays accurate when products change. Also includes JWT auth, server-side price checks and Redis caching.
-
-**Stack:** React · Zustand · Tailwind CSS · Node.js · Express · PostgreSQL · Redis
-🔗 [Repository](https://github.com/nurinirdnz/Jom-Beli)
-
-**Other work:** [CI/CD & automated testing lab](https://github.com/nurinirdnz/CSC640-week4-lab) (GitHub Actions) · CNN animal image classifier (TensorFlow, Streamlit) · clinical management system (PHP, Oracle SQL)
+<sub>Independent student prototype with simulated data; not an official Sime Darby Property product.</sub>
 
 ---
 
-## 🧰 Tech toolbox
+### 💬 FinWiseIQ — Islamic Finance & Compliance AI Chatbot
+An AI-powered **Retrieval-Augmented Generation (RAG)** chatbot built for Islamic Finance and Malaysian financial compliance, helping users get grounded, easy-to-understand answers on Shariah principles and regulatory guidelines.
+
+**Stack:** Python · RAG · LLM · AI Chatbot  
+🔗 [Repository](https://github.com/nurinirdnz/csc649-group03-finwiseiq)
+
+---
+
+### 🔥 AI Fire Hotspot & Haze Risk Monitor _(Final Year Project · Ongoing)_
+Combines NASA FIRMS satellite fire data with weather and air-quality metrics to classify hotspots, forecast next-day haze, and rank transboundary haze risks in Sarawak through an interactive monitoring dashboard for decision-makers.
+
+**Stack:** Python · pandas · scikit-learn · XGBoost · Streamlit · Folium  
+🔗 [Repository](https://github.com/nurinirdnz/Final-Year-Project)
+
+---
+
+### 🎓 JomDekan — Academic Collaboration Platform
+All-in-one student platform for sharing study resources, joining discussions, finding tutors, and using AI study tools—replacing scattered group chats and shared drives.
+
+**Stack:** React · TypeScript · Node.js · Express · PostgreSQL · OpenAI API · Docker  
+🔗 [Repository](https://github.com/nurinirdnz/Jom-Dekan)
+
+---
+
+### 🛒 JomBeli — Full-Stack E-Commerce App
+Built during the **KADA AI-Enabled Full Stack Bootcamp**. Features JWT authentication, Redis caching, server-side price validation, and atomic PostgreSQL order transactions with price snapshots to keep order history accurate.
+
+**Stack:** React · Zustand · Tailwind CSS · Node.js · Express · PostgreSQL · Redis  
+🔗 [Repository](https://github.com/nurinirdnz/Jom-Beli)
+
+---
+
+**Other Work:** [CI/CD & Automated Testing Lab](https://github.com/nurinirdnz/CSC640-week4-lab) (GitHub Actions) · CNN Animal Image Classifier (TensorFlow, Streamlit) · Clinical Management System (PHP, Oracle SQL)
+
+---
+
+## 🧰 Tech Toolbox
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,java,js,ts,php,postgres,mysql,react,nodejs,express,tailwind,tensorflow,git,githubactions,docker&perline=15&theme=light" alt="Python, Java, JavaScript, TypeScript, PHP, PostgreSQL, MySQL, React, Node.js, Express, Tailwind, TensorFlow, Git, GitHub Actions, Docker" />
 
-**Also:** SQL · Oracle SQL · SPSS · Requirements & system analysis · UML & ERD · REST APIs · Agile/Scrum · Automated testing
+**Analytics & Business:** SQL · Oracle SQL · SPSS · Requirements & System Analysis · UML & ERD  
+**Engineering & AI:** REST APIs · RAG / LLM Integration · Agile/Scrum · Automated Testing
 
 </div>
 
@@ -94,7 +101,7 @@ Built during the **KADA AI-Enabled Full Stack Bootcamp**. Orders and their items
 
 <br /><br />
 
-**Always happy to talk data, analytics or projects. Let's connect on [LinkedIn](https://www.linkedin.com/in/nurinirdinaz/).**
+**Always happy to talk data, analytics, or projects. Let's connect on [LinkedIn](https://www.linkedin.com/in/nurinirdinaz/).**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF4B8,45:FACC15,100:EAB308&height=100&section=footer" alt="" />
 
