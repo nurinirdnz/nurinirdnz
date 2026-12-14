@@ -21,6 +21,7 @@ I'm a Computer Science student pursuing a career as an **AI Software Engineer**.
 
 <div align="center">
 
+<a href="https://github.com/nurinirdnz/vendraloop"><img width="400" src="./assets/projects/vendraloop.svg" alt="VendraLoop — vending machine restock and repair planner" /></a>
 <a href="https://github.com/nurinirdnz/csc649-group03-finwiseiq"><img width="400" src="./assets/projects/finwiseiq.svg" alt="FinWiseIQ — AI RAG chatbot for Islamic Finance and Malaysian Financial Compliance" /></a>
 <a href="https://github.com/nurinirdnz/SimeTown"><img width="400" src="./assets/projects/simetown.svg" alt="SimeTown — multi-role smart township prototype" /></a>
 <a href="https://github.com/nurinirdnz/Jom-Dekan"><img width="400" src="./assets/projects/jomdekan.svg" alt="JomDekan — academic collaboration platform" /></a>
@@ -28,7 +29,7 @@ I'm a Computer Science student pursuing a career as an **AI Software Engineer**.
 
 <br />
 
-🌐 **Live Demo:** [Try SimeTown](https://simetown.onrender.com/) <sub>*(independent student prototype with simulated data; not an official Sime Darby Property product)*</sub>
+🌐 **Live Demos:** [Try VendraLoop](https://vendraloop.vercel.app) · [Try SimeTown](https://simetown.onrender.com/) <sub>*(independent student prototype with simulated data; not an official Sime Darby Property product)*</sub>
 
 </div>
 
@@ -37,6 +38,7 @@ I'm a Computer Science student pursuing a career as an **AI Software Engineer**.
 <br />
 
 - **💬 FinWiseIQ:** Designed the RAG architecture, Sentence Transformer embeddings, semantic retrieval with relevance fallback, conversation memory, and end-to-end evaluation grounded in BNM, SC Malaysia, IFSB, and FATF sources.
+- **🥤 VendraLoop:** Team Leader for ILMUcode: Jom Bina Hackathon 2026 (YTL AI Labs). Owned the AI/ML and decision systems: LightGBM quantile demand forecasts and restock sizing in a bilingual React and FastAPI web app that tells vending machine owners when to visit, what to buy and what to fix.
 - **🏙️ SimeTown:** Team Leader for the Sime Darby Property University Hackathon 2026. Aligned system design and UX with the challenge brief, contributed to full-stack development, and pitched the multi-role township prototype.
 - **🎓 JomDekan:** Built an all-in-one academic hub with AI-powered study tools, resource sharing, discussions, and tutoring using React, TypeScript, Node.js, PostgreSQL, OpenAI API, and Docker.
 - **🛒 JomBeli:** Built during the KADA AI-Enabled Full Stack Bootcamp with JWT authentication, Redis caching, server-side price validation, and atomic PostgreSQL transactions with price snapshots.

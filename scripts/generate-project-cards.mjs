@@ -10,6 +10,16 @@ const OUT_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'assets', 'p
 
 const PROJECTS = [
   {
+    file: 'vendraloop.svg',
+    monogram: 'VL',
+    tag: 'HACKATHON 2026 · TEAM LEADER',
+    title: 'VendraLoop',
+    subtitle: 'Vending Restock & Repair Planner',
+    lines: ['Mobile web app that tells vending owners when', 'to visit, what to buy and what to fix, using', 'LightGBM forecasts and no extra hardware.'],
+    stackLabel: 'STACK',
+    stack: ['React', 'TypeScript', 'FastAPI', 'LightGBM'],
+  },
+  {
     file: 'simetown.svg',
     monogram: 'ST',
     tag: 'HACKATHON 2026 · TEAM LEADER',
